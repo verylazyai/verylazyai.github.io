@@ -1,4 +1,4 @@
-// AI Tools Database - Comprehensive Collection (120 tools)
+// AI Tools Database - Comprehensive Collection (121 tools)
 const aiTools = [
     // WRITING TOOLS (20 tools) - with rankings
     {
@@ -145,7 +145,7 @@ const aiTools = [
         url: "https://articleforge.com", videoUrl: "", badge: "Trial"
     },
 
-    // IMAGE TOOLS (18 tools)
+    // IMAGE TOOLS (19 tools)
     {
         id: 21, name: "Midjourney", category: "image", icon: "🌌",
         description: "AI art generator known for stunning artistic image creation.",
@@ -274,6 +274,14 @@ const aiTools = [
         fullDescription: "Pixlr combines traditional editing with AI features.",
         features: ["AI cutout", "Background removal", "Enhancement", "Full editor", "Browser-based"],
         url: "https://pixlr.com/ai", videoUrl: "", badge: "Free"
+    },
+
+    {
+        id: 121, name: "Doodle to Art", category: "image", icon: "✏️",
+        description: "One free sketch-to-illustration result per signed-in account, downloadable without an added watermark.",
+        fullDescription: "Draw a composition in the browser, choose a visual style and generate an illustration. A failed attempt preserves the free turn. Further images use prepaid credits.",
+        features: ["Browser drawing canvas", "Style selection", "Aspect ratio selection", "Original image download"],
+        url: "https://doodletoart.site/", videoUrl: "", badge: "Freemium"
     },
 
     // VIDEO TOOLS (15 tools) - Continuing with remaining categories...
