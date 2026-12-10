@@ -276,6 +276,14 @@ const aiTools = [
         url: "https://pixlr.com/ai", videoUrl: "", badge: "Free"
     },
 
+    {
+        id: 121, name: "AI Christmas", category: "image", icon: "🎄",
+        description: "Combine 1-6 separate family and pet photos into one realistic Christmas portrait, 5x7 card, or 10s video.",
+        fullDescription: "AI Christmas combines 1 to 6 separate everyday photos of family members and pets into one realistic Christmas family portrait, printable 5x7 300 DPI card, online greeting card, or 10-second holiday video — with a free no-signup preview and 7-day automatic deletion.",
+        features: ["1-6 family & pet photos", "Free no-signup preview", "Printable 5x7 300 DPI cards", "10-second holiday videos", "7-day auto-delete privacy"],
+        url: "https://aichristmas.io/", videoUrl: "", badge: "Free"
+    },
+
     // VIDEO TOOLS (15 tools) - Continuing with remaining categories...
     {
         id: 39, name: "Runway Gen-2", category: "video", icon: "🎬",
