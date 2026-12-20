@@ -1,5 +1,6 @@
 // AI Tools Database - Comprehensive Collection (120 tools)
 const aiTools = [
+    {"id": 121, "name": "SealedIn", "category": "coding", "icon": "🔒", "description": "Privacy-focused AI router with no registration, uncensored models and abliterated routes; prepaid inference and free MCP model, pricing and documentation discovery.", "fullDescription": "Privacy-focused AI router with no registration, uncensored models and abliterated routes; prepaid inference and free MCP model, pricing and documentation discovery. No account or email required. See the official trust page for the privacy architecture and current beta boundaries.", "features": ["No registration", "Uncensored models", "Abliterated routes", "Free MCP discovery", "Prepaid inference"], "url": "https://sealedin.ai/", "videoUrl": "", "badge": "Paid"},
     // WRITING TOOLS (20 tools) - with rankings
     {
         id: 1, name: "ChatGPT", category: "writing", icon: "💬",
