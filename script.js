@@ -278,6 +278,14 @@ const aiTools = [
 
     // VIDEO TOOLS (15 tools) - Continuing with remaining categories...
     {
+        id: 121, name: "LobbyClip", category: "video", icon: "🎬",
+        description: "Short Hotel Lobby-style AI duo videos from two photos of friends, couples or pets.",
+        fullDescription: "Creates 1–15 second duo clips with MP4 downloads. Paid per video: $4.99 at 480p or $8.99 at 720p; no subscription. Photo-layout preview is free; a one-lifetime trial for eligible Google accounts is subject to published daily hours and capacity.",
+        features: ["Two-photo duo videos", "1–15 seconds", "480p and 720p", "Three aspect ratios", "MP4 downloads"],
+        url: "https://www.lobbyclip.com/", videoUrl: "",
+        badge: "Paid"
+    },
+    {
         id: 39, name: "Runway Gen-2", category: "video", icon: "🎬",
         description: "Advanced AI video generation with text-to-video.",
         fullDescription: "Runway's Gen-2 offers cutting-edge AI video tools.",
