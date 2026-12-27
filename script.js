@@ -865,6 +865,13 @@ const aiTools = [
         fullDescription: "You.com provides AI search with customizable sources.",
         features: ["AI search", "Custom sources", "Productivity apps", "Code search", "Privacy-focused"],
         url: "https://you.com", videoUrl: "", badge: "Free"
+    },
+    {
+        id: 121, name: "Shuka Planet", category: "productivity", icon: "🪐",
+        description: "AI subscription price comparison for ChatGPT Plus, Claude Pro, Gemini and more, with a free JSON price API.",
+        fullDescription: "Shuka Planet tracks public AI subscription prices, warranty terms and check dates, and offers a free JSON API plus a subscription cost calculator. No signup needed to browse prices.",
+        features: ["Price comparison", "Free JSON API", "Cost calculator", "Warranty terms", "No signup"],
+        url: "https://shukaplanet.com", videoUrl: "", badge: "Free"
     }
 ];
 
